@@ -1,5 +1,16 @@
 #HashiCorp
 
+## Image pullen
+
+´´´bash
+podman pull docker.io/hashicorp/vault:latest
+´´´
+alternativ wenn ein x509 Fehler aufschlägt
+
+´´´bash
+podman pull --tls-verify=false docker.io/hashicorp/vault:latest server 
+´´´
+
 ## Volume anlegen
 podman volume create vault-data
 
