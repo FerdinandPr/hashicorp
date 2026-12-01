@@ -12,7 +12,10 @@ podman pull --tls-verify=false docker.io/hashicorp/vault:latest server
 ```
 
 ## Volume anlegen
+
+```bash
 podman volume create vault-data
+```
 
 ## Container anstarten
 
